@@ -1,0 +1,399 @@
+{
+  "proje": "Nano Banana 4 — Yerel HD Görsel Üretim Motoru",
+  "bagimlilik": "Yok (%100 Saf JavaScript, çevrimdışı)",
+  "nano_banana_4": {
+    "cozunurluk": {
+      "genislik": 1280,
+      "yukseklik": 720,
+      "ufuk": 470
+    },
+    "stiller": [
+      "otomatik",
+      "sinematik",
+      "siberpunk",
+      "suluboya",
+      "piksel",
+      "anime"
+    ],
+    "ortamlar": [
+      "uzay",
+      "aurora",
+      "sehir",
+      "deniz",
+      "col",
+      "kis",
+      "orman",
+      "doga"
+    ],
+    "zamanlar": [
+      "gunduz",
+      "aksam",
+      "gece"
+    ],
+    "hava_efektleri": [
+      "yagmur",
+      "kar",
+      "sis",
+      "gokkusagi"
+    ],
+    "boyut_carpanlari": {
+      "buyuk": 1.35,
+      "normal": 1,
+      "kucuk": 0.72
+    },
+    "konumlar": [
+      "sol",
+      "orta",
+      "sağ"
+    ],
+    "adet_araligi": {
+      "min": 1,
+      "max": 10
+    },
+    "denoising_adimlari": 20,
+    "renkler": {
+      "kırmızı": "#ef4444",
+      "mavi": "#3b82f6",
+      "yeşil": "#22c55e",
+      "sarı": "#facc15",
+      "turuncu": "#f97316",
+      "mor": "#a855f7",
+      "pembe": "#ec4899",
+      "siyah": "#1e293b",
+      "beyaz": "#f8fafc",
+      "gri": "#94a3b8",
+      "kahverengi": "#92400e",
+      "turkuaz": "#06b6d4",
+      "altın": "#fbbf24",
+      "lacivert": "#1e3a8a"
+    },
+    "nesneler": [
+      {
+        "tip": "roket",
+        "ad": "roket",
+        "katman": "gok"
+      },
+      {
+        "tip": "gezegen",
+        "ad": "gezegen",
+        "katman": "gok"
+      },
+      {
+        "tip": "ufo",
+        "ad": "ufo",
+        "katman": "gok"
+      },
+      {
+        "tip": "ucak",
+        "ad": "uçak",
+        "katman": "gok"
+      },
+      {
+        "tip": "kus",
+        "ad": "kuş",
+        "katman": "gok"
+      },
+      {
+        "tip": "balon",
+        "ad": "balon",
+        "katman": "gok"
+      },
+      {
+        "tip": "kelebek",
+        "ad": "kelebek",
+        "katman": "gok"
+      },
+      {
+        "tip": "dag",
+        "ad": "dağ",
+        "katman": "arka"
+      },
+      {
+        "tip": "kale",
+        "ad": "kale",
+        "katman": "zemin"
+      },
+      {
+        "tip": "ev",
+        "ad": "ev",
+        "katman": "zemin"
+      },
+      {
+        "tip": "agac",
+        "ad": "ağaç",
+        "katman": "zemin"
+      },
+      {
+        "tip": "palmiye",
+        "ad": "palmiye",
+        "katman": "zemin"
+      },
+      {
+        "tip": "kaktus",
+        "ad": "kaktüs",
+        "katman": "zemin"
+      },
+      {
+        "tip": "cadir",
+        "ad": "çadır",
+        "katman": "zemin"
+      },
+      {
+        "tip": "fener",
+        "ad": "fener",
+        "katman": "zemin"
+      },
+      {
+        "tip": "kopru",
+        "ad": "köprü",
+        "katman": "zemin"
+      },
+      {
+        "tip": "araba",
+        "ad": "araba",
+        "katman": "zemin"
+      },
+      {
+        "tip": "robot",
+        "ad": "robot",
+        "katman": "zemin"
+      },
+      {
+        "tip": "kedi",
+        "ad": "kedi",
+        "katman": "zemin"
+      },
+      {
+        "tip": "kopek",
+        "ad": "köpek",
+        "katman": "zemin"
+      },
+      {
+        "tip": "kardan_adam",
+        "ad": "kardan adam",
+        "katman": "zemin"
+      },
+      {
+        "tip": "mantar",
+        "ad": "mantar",
+        "katman": "zemin"
+      },
+      {
+        "tip": "tekne",
+        "ad": "tekne",
+        "katman": "su"
+      },
+      {
+        "tip": "balik",
+        "ad": "balık",
+        "katman": "su"
+      }
+    ]
+  },
+  "resim_uretici_v2": {
+    "ortamlar": [
+      "gunduz",
+      "gece",
+      "aksam",
+      "uzay",
+      "col"
+    ],
+    "hava_efektleri": [
+      "kar",
+      "yagmur"
+    ],
+    "boyut_carpanlari": {
+      "buyuk": 1.35,
+      "normal": 1,
+      "kucuk": 0.72
+    },
+    "renkler": {
+      "kırmızı": "#e53935",
+      "mavi": "#1e88e5",
+      "yeşil": "#43a047",
+      "sarı": "#fdd835",
+      "turuncu": "#fb8c00",
+      "mor": "#8e24aa",
+      "pembe": "#ec407a",
+      "siyah": "#263238",
+      "beyaz": "#fafafa",
+      "gri": "#9e9e9e",
+      "kahverengi": "#6d4c41",
+      "turkuaz": "#00acc1",
+      "altın": "#ffb300",
+      "lacivert": "#1a237e"
+    },
+    "nesneler": [
+      {
+        "tip": "gunes",
+        "ad": "güneş",
+        "katman": "gok"
+      },
+      {
+        "tip": "ay",
+        "ad": "ay",
+        "katman": "gok"
+      },
+      {
+        "tip": "yildiz",
+        "ad": "yıldız",
+        "katman": "gok"
+      },
+      {
+        "tip": "bulut",
+        "ad": "bulut",
+        "katman": "gok"
+      },
+      {
+        "tip": "gokkusagi",
+        "ad": "gökkuşağı",
+        "katman": "gok"
+      },
+      {
+        "tip": "kus",
+        "ad": "kuş",
+        "katman": "gok"
+      },
+      {
+        "tip": "balon",
+        "ad": "balon",
+        "katman": "gok"
+      },
+      {
+        "tip": "dag",
+        "ad": "dağ",
+        "katman": "arka"
+      },
+      {
+        "tip": "ev",
+        "ad": "ev",
+        "katman": "zemin"
+      },
+      {
+        "tip": "agac",
+        "ad": "ağaç",
+        "katman": "zemin"
+      },
+      {
+        "tip": "kedi",
+        "ad": "kedi",
+        "katman": "zemin"
+      },
+      {
+        "tip": "cicek",
+        "ad": "çiçek",
+        "katman": "zemin"
+      },
+      {
+        "tip": "araba",
+        "ad": "araba",
+        "katman": "zemin"
+      },
+      {
+        "tip": "robot",
+        "ad": "robot",
+        "katman": "zemin"
+      },
+      {
+        "tip": "balik",
+        "ad": "balık",
+        "katman": "su"
+      },
+      {
+        "tip": "tekne",
+        "ad": "tekne",
+        "katman": "su"
+      },
+      {
+        "tip": "kalp",
+        "ad": "kalp",
+        "katman": "sekil"
+      },
+      {
+        "tip": "daire",
+        "ad": "daire",
+        "katman": "sekil"
+      },
+      {
+        "tip": "kare",
+        "ad": "kare",
+        "katman": "sekil"
+      },
+      {
+        "tip": "ucgen",
+        "ad": "üçgen",
+        "katman": "sekil"
+      },
+      {
+        "tip": "roket",
+        "ad": "roket",
+        "katman": "gok"
+      },
+      {
+        "tip": "gezegen",
+        "ad": "gezegen",
+        "katman": "gok"
+      },
+      {
+        "tip": "ucak",
+        "ad": "uçak",
+        "katman": "gok"
+      },
+      {
+        "tip": "kelebek",
+        "ad": "kelebek",
+        "katman": "gok"
+      },
+      {
+        "tip": "kale",
+        "ad": "kale",
+        "katman": "zemin"
+      },
+      {
+        "tip": "kopru",
+        "ad": "köprü",
+        "katman": "zemin"
+      },
+      {
+        "tip": "kopek",
+        "ad": "köpek",
+        "katman": "zemin"
+      },
+      {
+        "tip": "mantar",
+        "ad": "mantar",
+        "katman": "zemin"
+      },
+      {
+        "tip": "kaktus",
+        "ad": "kaktüs",
+        "katman": "zemin"
+      },
+      {
+        "tip": "kardan_adam",
+        "ad": "kardan adam",
+        "katman": "zemin"
+      },
+      {
+        "tip": "cadir",
+        "ad": "çadır",
+        "katman": "zemin"
+      },
+      {
+        "tip": "fener",
+        "ad": "fener",
+        "katman": "zemin"
+      }
+    ]
+  },
+  "ornek_promptlar": [
+    "siberpunk gecede yağmurlu şehirde sağda büyük kırmızı araba ve solda robot",
+    "kuzey ışıkları altında karlı dağda ortada kale ve kamp çadırı",
+    "uzayda büyük kırmızı roket ve solda mor gezegen ile sağda ufo",
+    "gün batımında denizde solda fener ve ortada iki tekne ile üç kuş",
+    "piksel sanat gece ormanda çadır, kedi ve mantar",
+    "suluboya gündüz doğada kırmızı ev, iki ağaç, gökkuşağı ve kelebek",
+    "anime akşam şehirde köprü, uçak ve büyük sarı balon",
+    "çölde gün batımında iki kaktüs, ufo ve köpek"
+  ]
+}
